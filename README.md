@@ -28,13 +28,6 @@ Talet före snedstrecket anger var placeringen börjar. `span` anger hur många 
 
 Den röda bilen har en fast plats längst upp till vänster. CSS Grid placerar automatiskt taxin, den blå bilen och bussen i de lediga rutorna i den ordning de står i HTML-filen.
 
-<details>
-<summary>Visa en närbild av parkeringsrutorna</summary>
-
-![Parkeringshuset med tre fordon till vänster, en körbana i mitten och en taxi ovanför limousinen till höger](garage-grid.png)
-
-</details>
-
 ## Prova själv
 
 Ändra en variabel i `:root` i CSS-filen, spara och ladda om sidan.
