@@ -2,17 +2,19 @@
     --garage-color: #163856;
     --parking-color: #1f486b;
     --accent-color: #ff6a00;
+    --background-color: #0d2235;
     --spacing: 10px;
+    --inner-shadow: inset 0 0 12px rgb(0 0 0 / 45%);
 }
 
 h1 {
     text-align: center;
-    color: var(--accent-color);
+    color: color-mix(in srgb, var(--accent-color) 85%, var(--background-color));
     margin-bottom: 20px;
 }
 
 body {
-    background-color: #0d2235;
+    background-color: var(--background-color);
     margin: 0;
     font-family: Arial, sans-serif;
 }
