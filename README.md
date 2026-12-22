@@ -2,7 +2,7 @@
 
 Fem fordon delar på sex parkeringsrutor. Limousinen tar upp två rutor på höjden och körbanan i mitten hålls fri. Övningen visar hur CSS Grid kan styra både placering och storlek i ett rutnät på 3 × 3.
 
-![Parkeringshuset med tre fordon till vänster, en körbana i mitten och en taxi ovanför limousinen till höger](garage-grid.png)
+![Parkeringshuset centrerat på en mörkblå sida med en körbana mellan två kolumner av parkeringsrutor](garage-overview.png)
 
 ## Öppna sidan
 
@@ -27,6 +27,13 @@ Fem fordon delar på sex parkeringsrutor. Limousinen tar upp två rutor på höj
 Talet före snedstrecket anger var placeringen börjar. `span` anger hur många rader elementet tar upp. Körbanan börjar på rad 1 och sträcker sig över alla tre raderna. Limousinen börjar på rad 2 och fyller de två nedersta rutorna till höger.
 
 Den röda bilen har en fast plats längst upp till vänster. CSS Grid placerar automatiskt taxin, den blå bilen och bussen i de lediga rutorna i den ordning de står i HTML-filen.
+
+<details>
+<summary>Visa en närbild av parkeringsrutorna</summary>
+
+![Parkeringshuset med tre fordon till vänster, en körbana i mitten och en taxi ovanför limousinen till höger](garage-grid.png)
+
+</details>
 
 ## Prova själv
 
